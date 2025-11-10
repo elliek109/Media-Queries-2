@@ -1,0 +1,87 @@
+h1 {
+  color: gray;
+  font-size: 50px;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  display: block;
+  background: white;
+}
+
+/* START BELOW THIS LINE */
+@media (min-width: 1000px) {
+    body {
+        background: teal;
+    }
+}
+@media (700px <= width <= 999px) {
+    body {
+        background: plum;
+    }
+}
+@media (max-width: 699px) {
+    body {
+        background: lightgray;
+    }
+}
+@media (min-width: 900px) and (max-height: 500px) {
+    h1 {
+        font-size: 36px;
+        letter-spacing: 4px;
+    }
+}
+@media (min-height: 700px) , (max-width: 500px) {
+    #one {
+        text-decoration: underline;
+    }
+    #three {
+        text-transform: uppercase;
+    }
+}
+@media (orientation: landscape) {
+    body {
+        display: flex;
+        flex-direction: row;
+    }
+}
+@media (orientation: portrait) {
+    h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+@media (orientation: portrait) and (max-width: 400px) {
+    h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+}
+@media (min-aspect-ratio: 16/9) {
+    #two {
+        border-bottom: 6px solid gray;
+    }
+}
+/* bonus */
+
+@media print {
+    h1 {
+        text-transform: uppercase;
+        color: black;
+        text-align: center;
+    }
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #000000;
+    color: #ffffff;
+  }
+}
+@media (801px <= width <= 815px) and (451px <= height <= 465px) {
+    body {
+        font-style: italic;
+        outline: 5px solid gray;
+    }
+}
